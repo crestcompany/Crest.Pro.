@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>إتمام الدفع | CREST</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Payment CSS -->
+    <link rel="stylesheet"
+          href="css/payment.css">
+
+</head>
+
+
+<body>
+
+<div class="checkout-page">
+
+    <div class="checkout-container">
+
+
+        <!-- =================================
+             HEADER
+        ================================== -->
+
+        <div class="checkout-header">
+
+            <div class="header-icon">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+
+            <div>
+
+                <h1>Order Summary</h1>
+
+                <span>ملخص الطلب</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             SELECTED PLAN
+        ================================== -->
+
+        <div class="checkout-section">
+
+            <span class="section-title">
+                SELECTED PLAN
+            </span>
+
+            <h2 id="packageName">
+                الباقة الأولى
+            </h2>
+
+        </div>
+
+
+        <!-- =================================
+             INCLUDED CAPABILITIES
+        ================================== -->
+
+        <div class="checkout-section">
+
+            <span class="section-title">
+                INCLUDED KEY CAPABILITIES
+            </span>
+
+
+            <ul class="capabilities"
+                id="packageFeatures">
+
+                <li>سيرة ذاتية احترافية ATS</li>
+
+                <li>ملف Word + PDF</li>
+
+                <li>LinkedIn Optimization</li>
+
+                <li>Cover Letter</li>
+
+                <li>تعديلات مجانية</li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =================================
+             TOTAL
+        ================================== -->
+
+        <div class="total-section">
+
+            <span>
+                TOTAL AMOUNT:
+            </span>
+
+            <strong id="packagePrice">
+                800 ج.م
+            </strong>
+
+        </div>
+
+
+        <!-- =================================
+             PAYMENT BOX
+        ================================== -->
+
+        <div class="payment-box">
+
+            <div class="payment-box-header">
+
+                <div>
+
+                    <h3>
+                        <i class="fa-solid fa-credit-card"></i>
+
+                        الدفع بالبطاقة
+                    </h3>
+
+                    <p>
+                        Visa / Mastercard
+                    </p>
+
+                </div>
+
+                <span class="amount-badge"
+                      id="amountBadge">
+                    800 EGP
+                </span>
+
+            </div>
+
+
+            <p class="payment-description">
+
+                يمكنك الدفع بأمان باستخدام بطاقة
+                Visa أو Mastercard.
+
+            </p>
+
+
+ <!-- زر الدفع بالبطاقة / التحويل البنكي -->
+<button
+    class="visa-button"
+    type="button"
+    onclick="document.getElementById('bankPayment').style.display='block'; document.getElementById('bankPayment').scrollIntoView({behavior:'smooth', block:'center'});">
+
+    <i class="fa-solid fa-credit-card"></i>
+
+    الدفع بالبطاقة البنكية أو بالفيزا
+
+</button>
+
+<a
+    href="#"
+    target="_blank"
+    id="fawaterkBtn"
+    class="payment-method fawaterk-btn"
+>
+    <i class="fas fa-credit-card"></i>
+    الدفع عبر فواتيرك
+</a>
+
+            
+
+            <!-- Vodafone -->
+
+            <div class="vodafone-payment">
+
+                <div class="vodafone-header">
+
+                    <div class="vodafone-icon">
+
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Vodafone Cash
+                        </h3>
+
+                        <p>
+                            الدفع عبر فودافون كاش
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+<div class="wallet">
+
+    <span>
+        رقم محفظة Vodafone Cash
+    </span>
+
+    <a href="tel:01096071995">
+        01096071995
+    </a>
+
+</div>
+<!-- Bank Payment -->
+
+<div id="bankPayment" class="bank-payment" style="display:none;">
+
+    <div class="bank-header">
+        <i class="fa-solid fa-building-columns"></i>
+        <h2>الدفع بالفيزا أو التحويل البنكي</h2>
+    </div>
+
+    <p class="bank-description">
+        يرجى التكرم بتحويل المبلغ إلى الحساب البنكي التالي:
+    </p>
+
+    <div class="bank-details">
+
+        <div>
+            <span>اسم المستفيد</span>
+            <strong>عمرو عماد السيد</strong>
+        </div>
+
+        <div>
+            <span>البنك</span>
+            <strong>بنك الإسكندرية</strong>
+        </div>
+
+        <div>
+            <span>الفرع</span>
+            <strong>السادات</strong>
+        </div>
+
+        <div>
+            <span>IBAN</span>
+            <strong dir="ltr">EG880005200700000207111046001</strong>
+        </div>
+
+        <div>
+            <span>SWIFT</span>
+            <strong dir="ltr">ALEXEGCX</strong>
+        </div>
+
+    </div>
+
+    <div class="bank-notice">
+
+        <i class="fa-solid fa-circle-info"></i>
+
+        <p>
+            بعد إتمام التحويل، يرجى إرسال صورة من إيصال التحويل
+            أو إشعار العملية لتأكيد الدفع والبدء في تنفيذ طلبك.
+        </p>
+
+    </div>
+
+    <a href="https://wa.me/201550227624"
+       target="_blank"
+       class="payment-confirm-btn">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        إرسال إثبات التحويل عبر واتساب
+
+    </a>
+
+</div>
+
+
+                <p class="vodafone-text">
+
+                    قم بتحويل قيمة الطلب إلى محفظة
+                    Vodafone Cash، ثم أرسل صورة إيصال
+                    التحويل لتأكيد الطلب.
+
+                </p>
+
+
+                <div class="receipt-buttons">
+
+                    <a href="https://wa.me/201550227624"
+                       target="_blank">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        إرسال الإيصال عبر واتساب
+
+                    </a>
+
+
+                    <a href="https://t.me/Crest_CV"
+                       target="_blank">
+
+                        <i class="fa-brands fa-telegram"></i>
+
+                        إرسال الإيصال عبر تيليجرام
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Back -->
+
+            <a href="index.html"
+               class="back-button">
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+                العودة إلى الموقع
+
+            </a>
+
+        </div>
+
+
+        <!-- =================================
+             SECURITY
+        ================================== -->
+
+        <div class="secure-payment">
+
+            <i class="fa-solid fa-lock"></i>
+
+            الدفع الآمن وحماية بيانات العميل
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =====================================
+   PACKAGE DATA
+===================================== */
+
+const packages = {
+
+    1: {
+        name: "Professional CV Package",
+        arabicName: "الباقة الأولى",
+        price: "800",
+        features: [
+            "سيرة ذاتية احترافية ATS",
+            "ملف Word + PDF",
+            "LinkedIn Optimization",
+            "Cover Letter",
+            "3 تعديلات مجانية"
+        ]
+    },
+
+    2: {
+        name: "Advanced CV Package",
+        arabicName: "الباقة الثانية",
+        price: "1200",
+        features: [
+            "سيرة ذاتية احترافية ATS",
+            "ملف Word + PDF",
+            "LinkedIn Optimization",
+            "Cover Letter",
+            "تعديلات مجانية"
+        ]
+    },
+
+    3: {
+        name: "Premium CV Package",
+        arabicName: "الباقة الثالثة",
+        price: "1500",
+        features: [
+            "سيرة ذاتية احترافية ATS",
+            "ملف Word + PDF",
+            "LinkedIn Optimization",
+            "Cover Letter",
+            "دعم ومراجعة احترافية"
+        ]
+    }
+
+};
+
+
+/* =====================================
+   GET PACKAGE FROM URL
+===================================== */
+
+const params = new URLSearchParams(
+    window.location.search
+);
+
+const packageNumber =
+    params.get("package") || "1";
+
+
+const selectedPackage =
+    packages[packageNumber] || packages[1];
+
+
+    /* =====================================
+   FAWATERK PAYMENT LINKS
+===================================== */
+
+const fawaterkLinks = {
+    "1": "https://app.fawaterk.com/pg/cv-46160",
+    "2": "https://app.fawaterk.com/pg/cv-46161",
+    "3": "https://app.fawaterk.com/pg/cv-46162"
+};
+
+const fawaterkBtn =
+    document.getElementById("fawaterkBtn");
+
+if (fawaterkBtn) {
+    fawaterkBtn.href =
+        fawaterkLinks[packageNumber] ||
+        fawaterkLinks["1"];
+}
+/* =====================================
+   DISPLAY PACKAGE
+===================================== */
+
+document.getElementById("packageName").textContent =
+    selectedPackage.arabicName;
+
+
+document.getElementById("packagePrice").textContent =
+    selectedPackage.price + " ج.م";
+
+
+document.getElementById("amountBadge").textContent =
+    selectedPackage.price + " EGP";
+
+
+const featuresList =
+    document.getElementById("packageFeatures");
+
+
+featuresList.innerHTML = "";
+
+
+selectedPackage.features.forEach(feature => {
+
+    const li = document.createElement("li");
+
+    li.textContent = feature;
+
+    featuresList.appendChild(li);
+
+});
+
+
+/* =====================================
+   CARD PAYMENT
+===================================== */
+function payByCard() {
+
+    const paymentLink = fawaterkLinks[packageNumber];
+
+    if (paymentLink) {
+        window.location.href = paymentLink;
+    } else {
+        alert("تعذر تحديد رابط الدفع لهذه الباقة.");
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
